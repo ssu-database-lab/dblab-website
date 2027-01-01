@@ -163,3 +163,13 @@
   letter-spacing: 0.02em;
   font-size: 0.7rem;
 }
+
+/* Soft badges: pale tint with a darker text tone so the label stays readable (light theme). */
+[data-theme='light'] .badge-soft.badge-warning { color: #8a5300; background-color: #fff3d6; }
+[data-theme='light'] .badge-soft.badge-info { color: #075985; background-color: #e0f2fe; }
+[data-theme='light'] .badge-soft.badge-success { color: #166534; background-color: #dcfce7; }
+[data-theme='light'] .badge-soft.badge-primary { color: #1f54a2; background-color: #e3ecf8; }
+[data-theme='light'] .badge-soft.badge-error { color: #b42318; background-color: #fee4e2; }
+[data-theme='light'] .badge-soft.badge-accent { color: #0f5e5a; background-color: #d9f3f1; }
+[data-theme='light'] .badge-soft.badge-secondary { color: #5b2a86; background-color: #efe5fb; }
+[data-theme='light'] .badge-soft.badge-neutral { color: #374151; background-color: #e8ebf0; }

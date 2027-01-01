@@ -102,7 +102,7 @@ const period = (p: (typeof projects)[number]) =>
             <div class="card-body gap-1 p-5">
               <div class="flex flex-wrap items-start justify-between gap-2">
                 <h3 class="font-semibold leading-snug">{ko ? p.title_kr : p.title_en}</h3>
-                <span class:list={['badge badge-sm', p.status === 'active' ? 'badge-primary' : 'badge-ghost']}>
+                <span class:list={['badge badge-soft badge-sm', p.status === 'active' ? 'badge-primary' : 'badge-ghost']}>
                   {p.status === 'active' ? t.active : t.completed}
                 </span>
               </div>

@@ -82,11 +82,11 @@ const newsTags: Record<string, { en: string; kr: string; cls: string }> = {
             </time>
             <span class="flex flex-wrap items-start gap-x-2 gap-y-1 text-[15px]">
               {newsTags[item.tag] && (
-                <span class:list={['badge badge-sm news-tag mt-0.5 font-semibold', newsTags[item.tag].cls]}>
+                <span class:list={['badge badge-soft badge-sm news-tag mt-0.5 font-semibold', newsTags[item.tag].cls]}>
                   {ko ? newsTags[item.tag].kr : newsTags[item.tag].en}
                 </span>
               )}
-              <span class="news-new badge badge-sm badge-error mt-0.5 hidden font-semibold" data-date={item.date}>
+              <span class="news-new badge badge-soft badge-sm badge-error mt-0.5 hidden font-semibold" data-date={item.date}>
                 NEW
               </span>
               <span class="min-w-0 flex-1 basis-64">{ko ? item.text_kr : item.text_en}</span>

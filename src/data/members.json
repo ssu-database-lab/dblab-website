@@ -138,8 +138,8 @@
       "email": "peppermint@soongsil.ac.kr",
       "interests_en": "Named-entity recognition, information extraction, and NER–LLM pipelines for rights metadata",
       "interests_kr": "개체명 인식(NER), 정보 추출, 권리 메타데이터를 위한 NER–LLM 파이프라인",
-      "bio_en": "SeongHun leads the named-entity recognition (NER) work on the lab's copyright rights-metadata project, building and evaluating Korean NER models and NER–LLM consolidation pipelines that extract metadata from openly licensed works. He is a co-author of the lab's JSAV 2025 journal article and the IC-EEECS 2026 papers.",
-      "bio_kr": "황성훈은 연구실 저작권 권리 메타데이터 프로젝트의 개체명 인식(NER) 연구를 이끌며, 공유저작물에서 메타데이터를 추출하는 한국어 NER 모델과 NER–LLM 통합 파이프라인을 구축·평가하고 있습니다. JSAV 2025 학술지 논문과 IC-EEECS 2026 논문의 공저자입니다.",
+      "bio_en": "SeongHun leads the named-entity recognition (NER) work on the lab's copyright rights-metadata project, building and evaluating Korean NER models and NER–LLM consolidation pipelines that extract metadata from openly licensed works. He is the first author of the lab's JSAV 2025 and JSF 2026 journal articles and of the KSAVS 2025 conference paper that received an Outstanding Paper Award, and an author of both IC-EEECS 2026 papers.",
+      "bio_kr": "황성훈은 연구실 저작권 권리 메타데이터 프로젝트의 개체명 인식(NER) 연구를 이끌며, 공유저작물에서 메타데이터를 추출하는 한국어 NER 모델과 NER–LLM 통합 파이프라인을 구축·평가하고 있습니다. JSAV 2025·JSF 2026 학술지 논문과 한국소프트웨어감정평가학회 2025 우수논문상 수상 논문의 제1저자이며, IC-EEECS 2026 논문 2편에도 저자로 참여했습니다.",
       "education": [
         {
           "when_en": "Now",

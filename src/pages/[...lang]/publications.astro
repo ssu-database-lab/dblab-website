@@ -42,14 +42,14 @@ const byYear = years.map((y) => ({ year: y, pubs: publications.filter((p) => p.y
             <li>
               <p class="mb-1.5 flex flex-wrap items-center gap-1.5">
                 {kinds[p.kind] && (
-                  <span class:list={['badge badge-sm pill font-semibold', kinds[p.kind].cls]}>
+                  <span class:list={['badge badge-soft badge-sm pill font-semibold', kinds[p.kind].cls]}>
                     {ko ? kinds[p.kind].kr : kinds[p.kind].en}
                   </span>
                 )}
-                {p.index && <span class="badge badge-sm pill badge-success font-semibold">{p.index}</span>}
-                {p.award && <span class="badge badge-sm pill badge-warning font-semibold">{p.award}</span>}
+                {p.index && <span class="badge badge-soft badge-sm pill badge-success font-semibold">{p.index}</span>}
+                {p.award && <span class="badge badge-soft badge-sm pill badge-warning font-semibold">{p.award}</span>}
                 {p.date && (
-                  <span class="news-new badge badge-sm badge-error hidden font-semibold" data-date={p.date}>
+                  <span class="news-new badge badge-soft badge-sm badge-error hidden font-semibold" data-date={p.date}>
                     NEW
                   </span>
                 )}
