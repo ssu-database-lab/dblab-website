@@ -26,5 +26,19 @@
     "status": "pending",
     "link": "https://patents.google.com/patent/KR20250077179A/ko",
     "review": null
+  },
+  {
+    "id": "kr-app-2025-0142192",
+    "number_app": "10-2025-0142192",
+    "number_reg": null,
+    "title": "보이스 피싱 탐지를 위한 역번역 데이터 기반 인공지능 모델 학습 방법 및 그 전자 장치",
+    "inventors": ["Dong-Joo Park (박동주)", "Milandu Keith Moussavou Boussougou (밀란두)", "SeongHun Hwang (황성훈)"],
+    "applicant_kr": "숭실대학교 산학협력단",
+    "applicant_en": "Foundation of Soongsil University-Industry Cooperation",
+    "filed": "2025-09-30",
+    "registered": null,
+    "status": "pending",
+    "link": null,
+    "review": null
   }
 ]

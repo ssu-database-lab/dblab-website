@@ -12,6 +12,16 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = strings(lang).publications;
+const ko = lang === 'ko';
+
+// Entry type → badge (full class names so Tailwind keeps them).
+const kinds: Record<string, { en: string; kr: string; cls: string }> = {
+  article: { en: 'Journal', kr: '학술지', cls: 'badge-primary' },
+  inproceedings: { en: 'Conference', kr: '학술대회', cls: 'badge-info' },
+  conference: { en: 'Conference', kr: '학술대회', cls: 'badge-info' },
+  misc: { en: 'Dataset', kr: '데이터셋', cls: 'badge-accent' },
+  unpublished: { en: 'In progress', kr: '진행 중', cls: 'badge-neutral' },
+};
 
 const publications = parseBib(bib).map(toPublication);
 const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
@@ -30,13 +40,26 @@ const byYear = years.map((y) => ({ year: y, pubs: publications.filter((p) => p.y
         <ol class="space-y-6">
           {pubs.map((p) => (
             <li>
+              <p class="mb-1.5 flex flex-wrap items-center gap-1.5">
+                {kinds[p.kind] && (
+                  <span class:list={['badge badge-sm pill font-semibold', kinds[p.kind].cls]}>
+                    {ko ? kinds[p.kind].kr : kinds[p.kind].en}
+                  </span>
+                )}
+                {p.index && <span class="badge badge-sm pill badge-success font-semibold">{p.index}</span>}
+                {p.award && <span class="badge badge-sm pill badge-warning font-semibold">{p.award}</span>}
+                {p.date && (
+                  <span class="news-new badge badge-sm badge-error hidden font-semibold" data-date={p.date}>
+                    NEW
+                  </span>
+                )}
+              </p>
               <p class="font-semibold leading-snug">{p.title}</p>
               {p.authors.length > 0 && (
                 <p class="mt-1 text-[15px] text-base-content/80">{formatAuthors(p.authors, p.etal)}</p>
               )}
               <p class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
                 <i class="text-base-content/70">{p.venue}</i>
-                {p.award && <span class="badge badge-soft badge-warning badge-sm">{p.award}</span>}
                 {p.links.map(([label, href]) => (
                   <a class="link link-primary" href={href}>
                     {label}
@@ -50,4 +73,10 @@ const byYear = years.map((y) => ({ year: y, pubs: publications.filter((p) => p.y
     ))
   }
 
+  <script is:inline>
+    document.querySelectorAll('.news-new[data-date]').forEach(function (el) {
+      var age = (Date.now() - new Date(el.dataset.date + 'T00:00:00').getTime()) / 864e5;
+      if (age >= 0 && age <= 60) el.classList.remove('hidden');
+    });
+  </script>
 </Base>

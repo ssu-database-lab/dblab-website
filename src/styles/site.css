@@ -157,3 +157,9 @@
 @media (prefers-reduced-motion: reduce) {
   .news-new { animation: none; }
 }
+
+/* Shared pill style for content badges (publications, members, patents). */
+.pill {
+  letter-spacing: 0.02em;
+  font-size: 0.7rem;
+}

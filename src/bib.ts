@@ -16,6 +16,12 @@ export interface Publication {
   etal: boolean;
   venue: string;
   award?: string;
+  /** BibTeX entry type: article, inproceedings, unpublished, misc … */
+  kind: string;
+  /** Indexing badge such as SCIE. */
+  index?: string;
+  /** Publication date (YYYY-MM-DD), used for the NEW badge. */
+  date?: string;
   links: [label: string, href: string][];
 }
 
@@ -184,6 +190,9 @@ export function toPublication(e: BibEntry): Publication {
     etal,
     venue: venueOf(e.type, text),
     award: text.award,
+    kind: e.type.toLowerCase(),
+    index: text.index,
+    date: raw(e.fields.date),
     links: links.filter((l): l is [string, string] => Boolean(l[1])),
   };
 }

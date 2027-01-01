@@ -82,8 +82,8 @@
       "email": "mbmk92@soongsil.ac.kr",
       "interests_en": "Korean voice-phishing detection, multimodal audio–text learning, on-device and privacy-preserving machine learning",
       "interests_kr": "한국어 보이스피싱 탐지, 멀티모달 오디오·텍스트 학습, 온디바이스·프라이버시 보존 머신러닝",
-      "bio_en": "Milandu is a researcher from Gabon working on Korean voice-phishing detection. He completed his Ph.D. at Soongsil University in December 2026 with a dissertation on Korean voice-phishing detection using text, acoustic, and multimodal representations. He received his M.S. from Soongsil University in February 2021 with a thesis on detecting voice-phishing crime by analyzing call content with AI, created the KorCCVi corpus, and is the first author of the lab's voice-phishing detection series — from the KCC 2021 study to the IEEE Access 2025 and 2026 articles. He serves as a reviewer for IEEE Access. Before graduate school he worked in industry at WeCrest (Seoul) and Huawei Technologies (Libreville).",
-      "bio_kr": "밀란두는 한국어 보이스피싱 탐지를 연구하는 가봉 출신 연구자로, 2026년 12월 텍스트·음향·멀티모달 표현을 활용한 한국어 보이스피싱 탐지 기법을 주제로 숭실대학교 박사 과정을 마쳤습니다. 2021년 2월 숭실대학교에서 통화 내용 분석을 통한 보이스피싱 범죄 탐지를 주제로 석사 학위를 받았고, KorCCVi 데이터셋을 구축했으며, KCC 2021 연구부터 IEEE Access 2025·2026 논문까지 연구실 보이스피싱 탐지 연구 시리즈의 제1저자로 참여해 왔습니다. IEEE Access 리뷰어로 활동하고 있으며, 대학원 진학 전에는 WeCrest(서울)와 Huawei Technologies(리브르빌)에서 근무했습니다.",
+      "bio_en": "Milandu is a researcher from Gabon working on Korean voice-phishing detection. He completed his Ph.D. at Soongsil University in December 2026 with a dissertation on Korean voice-phishing detection using text, acoustic, and multimodal representations. He received his M.S. from Soongsil University in February 2021 with a thesis on detecting voice-phishing crime by analyzing call content with AI, created the KorCCVi corpus, and is the first author of the lab's voice-phishing detection series — from the KCC 2021 study to the IEEE Access 2025 and 2026 articles. On the lab's copyright rights-metadata project he built the NER–LLM consolidation pipeline (IC-EEECS 2026). Alongside his studies he worked as a data scientist at WeCrest and the Daewoong Foundation and, since 2025, as an AI-LLM engineer at Enaible (Too Much AI); before graduate school he worked at Huawei Technologies in Libreville, Gabon.",
+      "bio_kr": "밀란두는 한국어 보이스피싱 탐지를 연구하는 가봉 출신 연구자로, 2026년 12월 텍스트·음향·멀티모달 표현을 활용한 한국어 보이스피싱 탐지 기법을 주제로 숭실대학교 박사 과정을 마쳤습니다. 2021년 2월 숭실대학교에서 통화 내용 분석을 통한 보이스피싱 범죄 탐지를 주제로 석사 학위를 받았고, KorCCVi 데이터셋을 구축했으며, KCC 2021 연구부터 IEEE Access 2025·2026 논문까지 연구실 보이스피싱 탐지 연구 시리즈의 제1저자로 참여해 왔습니다. 연구실 저작권 권리 메타데이터 과제에서는 NER–LLM 통합(중재) 파이프라인을 구축했습니다(IC-EEECS 2026). 학업과 병행해 WeCrest와 대웅재단에서 데이터 사이언티스트로, 2025년부터는 Enaible(Too Much AI)에서 AI-LLM 엔지니어로 일하고 있으며, 대학원 진학 전에는 가봉 리브르빌의 Huawei Technologies에서 근무했습니다.",
       "education": [
         {
           "when_en": "2027.02",
@@ -105,6 +105,10 @@
         }
       ],
       "awards": [
+        {
+          "year": "2025",
+          "text": "Outstanding Paper Award (우수논문상), KSAVS 2025 Fall Conference"
+        },
         {
           "year": "2022",
           "text": "Outstanding Paper Award (우수논문상), KCC 2022 — KIISE"
@@ -144,7 +148,12 @@
           "kr": "숭실대학교 대학원 컴퓨터학과 석사과정 재학"
         }
       ],
-      "awards": [],
+      "awards": [
+        {
+          "year": "2025",
+          "text": "Outstanding Paper Award (우수논문상), KSAVS 2025 Fall Conference"
+        }
+      ],
       "links": {
         "github": "https://github.com/hwangseonghun1225",
         "orcid": "https://orcid.org/0009-0003-3565-4610",

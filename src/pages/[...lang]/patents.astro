@@ -18,18 +18,18 @@ const t = strings(lang).patents;
 
   <ol class="mt-10 space-y-6">
     {
-      patents.map((p) => (
+      [...patents].sort((a, b) => b.filed.localeCompare(a.filed)).map((p) => (
         <li>
           <p class="font-semibold leading-snug">{p.title}</p>
           <p class="mt-1 text-[15px] text-base-content/80">{p.inventors.join(', ')}</p>
           <p class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-base-content/70">
-            <span class:list={['badge badge-sm', p.status === 'granted' ? 'badge-primary' : 'badge-ghost']}>
+            <span class:list={['badge badge-sm pill font-semibold', p.status === 'granted' ? 'badge-primary' : 'badge-warning']}>
               {p.status === 'granted' ? t.granted : t.pending}
             </span>
             {p.number_reg
               ? `${t.registered} ${p.number_reg} (${formatDay(p.registered!, lang)})`
               : `${t.filed} ${p.number_app} (${formatDay(p.filed, lang)})`}
-            <a class="link link-primary" href={p.link}>Google Patents</a>
+            {p.link && <a class="link link-primary" href={p.link}>Google Patents</a>}
           </p>
         </li>
       ))

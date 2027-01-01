@@ -52,7 +52,16 @@ const alumniGroups = [
                 />
                 <div class="min-w-0">
                   <h3 class="text-lg font-bold leading-snug">{ko ? m.name_kr : m.name_en}</h3>
-                  <p class="text-sm font-medium text-primary">{ko ? m.role_kr : m.role_en}</p>
+                  <p class="mt-1 flex flex-wrap gap-1.5">
+                    <span class="badge badge-sm pill badge-primary font-semibold">{ko ? m.role_kr : m.role_en}</span>
+                    {m.awards.map((a) => (
+                      <span class="badge badge-sm pill badge-warning font-semibold" title={a.text}>
+                        {a.text.includes('Encouragement')
+                          ? ko ? `장려논문상 ${a.year}` : `Encouragement Award ${a.year}`
+                          : ko ? `우수논문상 ${a.year}` : `Outstanding Paper ${a.year}`}
+                      </span>
+                    ))}
+                  </p>
                   <p class="mt-1 text-sm text-base-content/80">{ko ? m.interests_kr : m.interests_en}</p>
                 </div>
               </div>
