@@ -31,10 +31,10 @@
   --wash-2: rgb(0 153 231 / 0.08);
 }
 
-/* Dark theme: used when the OS prefers dark, or when chosen with the toggle. */
+/* Dark theme: used only when chosen with the toggle; light is the default. */
 @plugin 'daisyui/theme' {
   name: 'dark';
-  prefersdark: true;
+  prefersdark: false;
   --color-base-100: #141b26;
   --color-base-200: #0c111a;
   --color-base-300: #273244;
@@ -137,13 +137,5 @@
   }
   [data-theme='dark'] .theme-moon {
     display: none;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme]) .theme-sun {
-      display: block;
-    }
-    :root:not([data-theme]) .theme-moon {
-      display: none;
-    }
   }
 }

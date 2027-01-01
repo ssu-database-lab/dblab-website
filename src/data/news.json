@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-29",
+    "tag": "paper",
+    "text_en": "IEEE Access publishes our comparison of acoustic representations for Korean voice-phishing detection, with codec-sensitivity and on-device feasibility analysis (Early Access).",
+    "text_kr": "코덱 민감도와 온디바이스 실행 가능성 분석을 포함한 한국어 보이스피싱 탐지용 음향 표현 비교 연구가 IEEE Access에 게재되었습니다(Early Access)."
+  },
+  {
+    "date": "2026-12-02",
+    "tag": "people",
+    "text_en": "Milandu Keith Moussavou Boussougou passes his Ph.D. final defense with a dissertation on Korean voice-phishing detection using text, acoustic, and multimodal representations.",
+    "text_kr": "밀란두가 텍스트·음향·멀티모달 표현을 활용한 한국어 보이스피싱 탐지 연구로 박사학위 최종 심사를 통과했습니다."
+  },
+  {
     "date": "2026-07-01",
     "tag": "paper",
     "text_en": "Two papers accepted at IC-EEECS 2026 — the NER–LLM consolidation pipeline for metadata extraction from Korean public-domain rights documents, and the KLUE-BERT B-I-O training-data composition analysis.",
