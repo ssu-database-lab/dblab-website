@@ -2,18 +2,45 @@
 
 Website of DBLab (Prof. Dong-Joo Park), School of Computer Science and
 Engineering, Soongsil University. Static site, English at `/…` and Korean at `/ko/…`,
-deployed to GitHub Pages at <https://db.ssu.ac.kr> on every push to `main`.
+served at <https://db.ssu.ac.kr> from the lab server (see [Deploy](#deploy)).
 
 Built with [Astro 5](https://astro.build), [Tailwind CSS 4](https://tailwindcss.com),
 and [DaisyUI 5](https://daisyui.com). The only client-side script is the small
-light/dark toggle in `src/layouts/Base.astro`; the OS setting is used until a
-visitor picks one.
+light/dark toggle in `src/layouts/Base.astro`; the site starts in the light
+theme and remembers a visitor's choice.
 
 ```bash
 npm install
 npm run dev      # http://localhost:4321
 npm run build    # into dist/
 ```
+
+## Deploy
+
+Pushing to `main` does **not** update the live site. db.ssu.ac.kr is served by
+Caddy on the lab server from `/srv/www/db`, so a deploy is a build plus a copy.
+You need SSH access to the lab server (ask the lab admin); the commands below
+assume a host alias `dblab` in your `~/.ssh/config`.
+
+```bash
+git pull                  # start from the latest main: the copy replaces the whole site
+npm ci                    # after a pull that changed package-lock.json
+npm run build             # astro build + scripts/postbuild.mjs (do not skip postbuild)
+ssh dblab 'cp -a /srv/www/db ~/site_backup_db_$(date +%Y%m%d)'   # backup
+rsync -a --delete dist/ dblab:/srv/www/db/
+```
+
+Then open the changed pages on <https://db.ssu.ac.kr>. To roll back, copy the
+backup folder into `/srv/www/db/` the same way.
+
+- The server folder belongs to the login account, so deploying needs no `sudo`.
+- Caching (set in `/etc/caddy/Caddyfile`, which needs `sudo`): pages are sent
+  with `Cache-Control: no-cache`, so visitors see updates right away; files in
+  `/_astro/` have hashed names and are cached for a year. A trailing slash
+  (`/publications/`) redirects to `/publications`.
+- `.github/workflows/deploy.yml` still publishes to GitHub Pages on every push,
+  but `ssu-database-lab.github.io/dblab-website` only redirects to db.ssu.ac.kr,
+  so that run has no visible effect.
 
 ## Where to edit
 
