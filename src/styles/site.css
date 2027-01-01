@@ -139,3 +139,21 @@
     display: none;
   }
 }
+
+/* News badges: small coloured pills; the NEW pill gently pulses to draw the eye. */
+.news-tag,
+.news-new {
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+}
+.news-new {
+  animation: news-pulse 2.4s ease-in-out infinite;
+}
+@keyframes news-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--color-error) 45%, transparent); }
+  50% { box-shadow: 0 0 0 6px color-mix(in oklab, var(--color-error) 0%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .news-new { animation: none; }
+}
